@@ -86,7 +86,7 @@ Customer-Churn-Predictor/
 
 Try the Customer Churn Predictor here:
 
-[https://customerchurn-yp2syvs3nwhwwq7zf9gszd.streamlit.app/]
+[https://share.streamlit.io/user/chinwenwa-sketch]
 
 💡 Project Impact
 
